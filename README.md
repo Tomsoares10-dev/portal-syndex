@@ -28,6 +28,7 @@ Funciona no computador e no celular. No celular dá para instalar como app:
 | Cotações e propostas | Propostas Compactas | Portal (`/propostas-compactas`, proposta de serviços aduaneiros em PDF no timbrado) |
 | Cotações e propostas | Proposta TTD | Site (GitHub, `syndex-proposta-ttd`) |
 | Cotações e propostas | Dados da proposta | Site (GitHub, `syndex-dados-proposta`) |
+| Logística e fronteiras | Aduanas Terrestres Brasil | Portal (`/fronteiras`, página aberta sem senha: travessias alfandegadas com os vizinhos, Receita, anuentes, comércio por travessia e sugestão de travessia por origem e destino) |
 | Cotações e propostas | Estimativa de custo | Portal (`/estimativa`) |
 | Cotações e propostas | Mini proposta rodoviária | Portal (`/mini-proposta`) |
 | Fidelização | Cupom Especial | Portal (`/cupom`) |
