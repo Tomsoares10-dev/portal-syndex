@@ -5,7 +5,8 @@
     "cotacao/index.html",
     "passaporte/index.html",
     "invoice-cotacao/index.html",
-    "ficha-cotacao/index.html"
+    "ficha-cotacao/index.html",
+    "fronteiras/index.html"
   ],
   "tela_sempre": [
     "index.html"
