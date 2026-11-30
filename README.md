@@ -26,6 +26,7 @@ Funciona no computador e no celular. No celular dá para instalar como app:
 | Cotações e propostas | Solicitação para Pricing | Portal (`/pricing`) |
 | Cotações e propostas | Gerador de propostas | Portal (`/propostas`) |
 | Cotações e propostas | Propostas Compactas | Portal (`/propostas-compactas`, proposta de serviços aduaneiros em PDF no timbrado) |
+| Cotações e propostas | Proposta MAPA Bebidas | Portal (`/proposta-mapa`, registro da empresa e dos produtos no MAPA em PDF no timbrado, valores e prazos editáveis; rascunho salvo no aparelho) |
 | Cotações e propostas | Proposta TTD | Site (GitHub, `syndex-proposta-ttd`) |
 | Cotações e propostas | Dados da proposta | Site (GitHub, `syndex-dados-proposta`) |
 | Logística e fronteiras | Aduanas Terrestres Brasil | Portal (`/fronteiras`, página aberta sem senha: travessias alfandegadas com os vizinhos, Receita, anuentes, comércio por travessia e sugestão de travessia por origem e destino) |
@@ -57,6 +58,7 @@ As ferramentas que abrem no Claude são links privados: só funcionam para quem 
 - `cotacao-frete/` — Syndex Cotações, cotação de frete marítimo em PDF (modelo em branco)
 - `propostas/` — Gerador de propostas comerciais em PDF (vendedor: Tomás Soares)
 - `propostas-compactas/` — Propostas Compactas: um PDF no timbrado com os serviços escolhidos para o mesmo cliente (desembaraço de importação e de exportação, TTD, Radar Siscomex e registro no MAPA), cada um liga/desliga; rascunho salvo no aparelho
+- `proposta-mapa/` — Proposta MAPA Bebidas: réplica da proposta de registro de empresa e regularização de produtos no MAPA (sem o TTD), no timbrado em 1 página; valores do registro e da rotulagem (com quantidade e total opcionais), prazos de execução e validade, pagamento, nota, cliente e data editáveis; título, serviços e parágrafo final editáveis direto na folha; aviso se o texto passar do limite da folha; rascunho salvo no aparelho
 - `visitas/` — Diário de Visitas: agenda, anotações, próximos passos e relatório do mês (dados no aparelho)
 - `roteiros/` — Roteiro de Visitas: cronograma de segunda a sexta para viagens a clientes, com cadastro de clientes, reuniões avulsas, horário marcado, pessoas por visita (brindes), rota do dia no Google Maps/Waze e folha em PDF (dados no aparelho; o cadastro pode ser exportado e importado)
 - `chat/` — Syndex Chat, protótipo do WhatsApp comercial (dados de exemplo)
